@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sarat Kumar Kalagara | Portfolio</title>
+  <meta name="description" content="Portfolio of Sarat Kumar Kalagara — Backend Developer and ML Enthusiast. Projects: DocPoint, Farmly, Uni-Trade. Contact via LinkedIn or Email." />
+  <meta name="author" content="Sarat Kumar Kalagara" />
+  <link rel="icon" href="p.jpg" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#000000',
+            secondary: '#000000',
+            dark: '#000000'
+          },
+          boxShadow: {
+            soft: '0 10px 30px -10px rgba(0,0,0,0.25)'
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Inter font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, 'Helvetica Neue', Arial, 'Noto Sans', 'Apple Color Emoji', 'Segoe UI Emoji'; }
+    html { scroll-behavior: smooth; }
+  </style>
+</head>
+<body class="bg-white text-black">
+  <!-- Nav -->
+  <header class="fixed top-0 w-full z-40 border-b border-gray-300 bg-white/90 backdrop-blur">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 relative">
+      <div class="flex items-center justify-between h-16">
+        <a href="#home" class="flex items-center gap-2">
+          <img src="p.jpg" alt="Sarat" class="h-8 w-8 rounded-full object-cover" />
+          <span class="font-semibold">Sarat K Kalagara</span>
+        </a>
+        <!-- Mobile menu button -->
+        <button id="mobileMenuBtn" class="md:hidden inline-flex items-center justify-center p-2 rounded-md border border-gray-300 hover:border-black" aria-label="Open menu" aria-expanded="false">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-5 h-5">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+          </svg>
+        </button>
+
+        <nav class="hidden md:flex items-center gap-6 text-sm">
+          <a href="#about" class="hover:text-black">About</a>
+          <a href="#skills" class="hover:text-black">Skills</a>
+          <a href="#projects" class="hover:text-black">Projects</a>
+          <a href="#contact" class="hover:text-black">Contact</a>
+          <a href="https://drive.google.com/file/d/1XJIZL7B4uzVM5PI78E1fwpH-jxnuyasd/view?usp=sharing" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-3 py-1.5 rounded-md bg-black text-white hover:bg-gray-800">Resume</a>
+        </nav>
+      </div>
+      <!-- Mobile dropdown menu -->
+      <div id="mobileMenu" class="md:hidden hidden absolute right-4 mt-2 w-56 rounded-lg border border-gray-300 bg-white shadow-xl">
+        <div class="py-2 text-sm">
+          <a href="#about" class="block px-4 py-2 hover:bg-gray-50">About</a>
+          <a href="#skills" class="block px-4 py-2 hover:bg-gray-50">Skills</a>
+          <a href="#projects" class="block px-4 py-2 hover:bg-gray-50">Projects</a>
+          <a href="#contact" class="block px-4 py-2 hover:bg-gray-50">Contact</a>
+          <a href="https://drive.google.com/file/d/1XJIZL7B4uzVM5PI78E1fwpH-jxnuyasd/view?usp=sharing" target="_blank" rel="noopener" class="block px-4 py-2 hover:bg-gray-50">Resume</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section id="home" class="relative pt-28 pb-20">
+      <div class="absolute inset-0 -z-10"></div>
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 grid md:grid-cols-2 gap-10 items-center">
+        <div class="flex justify-center md:justify-start">
+          <div class="relative">
+            <div class="absolute -inset-1 rounded-2xl bg-gray-300/50 blur"></div>
+            <img src="p.jpg" alt="Sarat Kumar Kalagara" class="relative w-56 h-56 sm:w-64 sm:h-64 rounded-2xl object-cover border border-gray-200 shadow-2xl" />
+          </div>
+        </div>
+        <div>
+          <h1 class="text-3xl sm:text-5xl font-extrabold leading-tight">
+            Hi, I'm <span class="text-black">Sarat</span> —
+            <span class="block">Backend Developer & ML Enthusiast</span>
+          </h1>
+          <p class="mt-4 text-gray-600 max-w-xl">Code with purpose, scale with vision. I build robust backends and delightful UIs with measurable performance and security improvements.</p>
+          <div class="mt-6 flex flex-wrap gap-3">
+            <a href="#projects" class="px-5 py-2.5 rounded-md bg-black text-white hover:bg-gray-800">View Projects</a>
+            <a href="https://github.com/Sarat20" target="_blank" rel="noopener" class="px-5 py-2.5 rounded-md border border-gray-300 hover:border-black">GitHub</a>
+            <a href="https://www.linkedin.com/in/sarat-kumar-kalagara-673b2b264" target="_blank" rel="noopener" class="px-5 py-2.5 rounded-md border border-gray-300 hover:border-black">LinkedIn</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="py-16 border-t border-gray-200">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 grid md:grid-cols-3 gap-8">
+        <h2 class="text-2xl font-bold md:col-span-1">About</h2>
+        <div class="md:col-span-2 space-y-4 text-gray-600">
+          <p>
+            B.Tech CSE student at IIIT Kottayam focused on backend engineering. I enjoy designing scalable systems, reducing latency, and improving security while keeping the UI clean and accessible.
+          </p>
+          <ul class="grid sm:grid-cols-2 gap-3 text-sm">
+            <li class="flex items-center gap-2"><span class="h-1.5 w-1.5 rounded-full bg-black"></span> Primary: Node.js, Express, MongoDB, SQL</li>
+            <li class="flex items-center gap-2"><span class="h-1.5 w-1.5 rounded-full bg-black"></span> Frontend: HTML, CSS, React</li>
+            <li class="flex items-center gap-2"><span class="h-1.5 w-1.5 rounded-full bg-black"></span> Tools: Postman, VS Code, Jupyter Notebook</li>
+            <li class="flex items-center gap-2"><span class="h-1.5 w-1.5 rounded-full bg-black"></span> ML: AI, ML, NLP, DP</li>
+            <li class="flex items-center gap-2"><span class="h-1.5 w-1.5 rounded-full bg-black"></span> Core: C++ (Core), Java (Core)</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="py-16">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <h2 class="text-2xl font-bold">Skills</h2>
+        <div class="mt-6 grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+          <div class="p-5 rounded-xl border border-gray-200 bg-white">
+            <h3 class="font-semibold text-black">Frontend</h3>
+            <p class="mt-2 text-sm text-gray-600">HTML, CSS, React, JavaScript</p>
+          </div>
+          <div class="p-5 rounded-xl border border-gray-200 bg-white">
+            <h3 class="font-semibold text-black">Backend</h3>
+            <p class="mt-2 text-sm text-gray-600">Node.js, Express, REST APIs, Auth, Redis</p>
+          </div>
+          <div class="p-5 rounded-xl border border-gray-200 bg-white">
+            <h3 class="font-semibold text-black">Databases</h3>
+            <p class="mt-2 text-sm text-gray-600">MongoDB, SQL</p>
+          </div>
+          <div class="p-5 rounded-xl border border-gray-200 bg-white">
+            <h3 class="font-semibold text-black">Tools</h3>
+            <p class="mt-2 text-sm text-gray-600">Postman, VS Code, Jupyter Notebook</p>
+          </div>
+          <div class="p-5 rounded-xl border border-gray-200 bg-white">
+            <h3 class="font-semibold text-black">Machine Learning</h3>
+            <p class="mt-2 text-sm text-gray-600">AI, ML, NLP, DL</p>
+          </div>
+          <div class="p-5 rounded-xl border border-gray-200 bg-white">
+            <h3 class="font-semibold text-black">Core Languages</h3>
+            <p class="mt-2 text-sm text-gray-600">C++, Java (Core)</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="py-16 border-y border-gray-200 bg-white">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="flex items-end justify-between gap-4">
+          <h2 class="text-2xl font-bold">Featured Projects</h2>
+          <div class="flex items-center gap-4 text-sm">
+            <a href="https://github.com/Sarat20" target="_blank" rel="noopener" class="text-black hover:underline">All repos →</a>
+            <a href="https://drive.google.com/file/d/1XJIZL7B4uzVM5PI78E1fwpH-jxnuyasd/view?usp=sharing" target="_blank" rel="noopener" class="text-black hover:underline">Resume →</a>
+          </div>
+        </div>
+
+        <div class="mt-8 grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- DocPoint -->
+          <article class="p-6 rounded-xl border border-gray-200 bg-white hover:border-black transition">
+            <div class="flex items-center justify-between">
+              <h3 class="text-lg font-semibold">DocPoint</h3>
+              <span class="text-xs px-2 py-0.5 rounded bg-black text-white">Featured</span>
+            </div>
+            <p class="mt-2 text-sm text-gray-600">Doctor appointment booking platform with separate patient/doctor flows and real-time earnings for doctors.</p>
+            <ul class="mt-3 text-xs text-gray-500 flex flex-wrap gap-2">
+              <li class="px-2 py-0.5 rounded bg-white border border-gray-200">React</li>
+              <li class="px-2 py-0.5 rounded bg-white border border-gray-200">Tailwind</li>
+              <li class="px-2 py-0.5 rounded bg-white border border-gray-200">Node</li>
+              <li class="px-2 py-0.5 rounded bg-white border border-gray-200">Express</li>
+              <li class="px-2 py-0.5 rounded bg-white border border-gray-200">MongoDB</li>
+              <li class="px-2 py-0.5 rounded bg-white border border-gray-200">JWT</li>
+              <li class="px-2 py-0.5 rounded bg-white border border-gray-200">Render</li>
+            </ul>
+            <ul class="mt-4 space-y-1.5 text-sm text-gray-600 list-disc list-inside">
+              <li>90% security improvement via robust auth (JWT), role-based access, and validation</li>
+              <li>35% API latency reduction through optimized queries and caching</li>
+              <li>Doctor and user auth with profile & image upload</li>
+              <li>Browse doctors by specialization; book/cancel slots</li>
+              <li>Doctor availability management and earnings tracking</li>
+            </ul>
+            <div class="mt-5 flex gap-3 text-sm">
+              <a class="px-3 py-1.5 rounded-md bg-black text-white hover:bg-gray-800" href="https://docpoint.onrender.com/" target="_blank" rel="noopener">Live</a>
+              <a class="px-3 py-1.5 rounded-md border border-gray-300 hover:border-black" href="https://github.com/Sarat20/docpoint" target="_blank" rel="noopener">Code</a>
+            </div>
+          </article>
+
+          <!-- Farmly -->
+          <article class="p-6 rounded-xl border border-gray-200 bg-white hover:border-black transition">
+            <div class="flex items-center justify-between">
+              <h3 class="text-lg font-semibold">Farmly</h3>
+              <span class="text-xs px-2 py-0.5 rounded bg-black text-white">Featured</span>
+            </div>
+            <p class="mt-2 text-sm text-gray-600">Farm-to-home multi‑vendor e‑commerce with real‑time order tracking and vendor dashboards.</p>
+            <ul class="mt-3 text-xs text-gray-500 flex flex-wrap gap-2">
+              <li class="px-2 py-0.5 rounded bg-white border border-gray-200">React</li>
+              <li class="px-2 py-0.5 rounded bg-white border border-gray-200">Tailwind</li>
+              <li class="px-2 py-0.5 rounded bg-white border border-gray-200">Node</li>
+              <li class="px-2 py-0.5 rounded bg-white border border-gray-200">Express</li>
+              <li class="px-2 py-0.5 rounded bg-white border border-gray-200">MongoDB</li>
+              <li class="px-2 py-0.5 rounded bg-white border border-gray-200">JWT</li>
+              <li class="px-2 py-0.5 rounded bg-white border border-gray-200">Cloudinary</li>
+              <li class="px-2 py-0.5 rounded bg-white border border-gray-200">Multer</li>
+              <li class="px-2 py-0.5 rounded bg-white border border-gray-300">Render</li>
+            </ul>
+            <ul class="mt-4 space-y-1.5 text-sm text-gray-600 list-disc list-inside">
+              <li>35% server response improvement by optimizing API endpoints and DB access patterns</li>
+              <li>User/vendor auth, vendor product CRUD</li>
+              <li>Order placement with item‑level cancel</li>
+              <li>Vendor order management & delivery status updates</li>
+            </ul>
+            <div class="mt-5 flex gap-3 text-sm">
+              <a class="px-3 py-1.5 rounded-md bg-black text-white hover:bg-gray-800" href="https://farmly-frontend.onrender.com/" target="_blank" rel="noopener">Live</a>
+              <a class="px-3 py-1.5 rounded-md border border-gray-300 hover:border-black" href="https://github.com/Sarat20/farmly" target="_blank" rel="noopener">Code</a>
+            </div>
+          </article>
+
+          <!-- Uni-Trade -->
+          <article class="p-6 rounded-xl border border-gray-300 bg-white hover:border-black transition">
+            <h3 class="text-lg font-semibold">Uni‑Trade</h3>
+            <p class="mt-2 text-sm text-gray-600">Campus marketplace with real‑time chat and caching for a fast trading experience.</p>
+            <ul class="mt-3 text-xs text-gray-500 flex flex-wrap gap-2">
+              <li class="px-2 py-0.5 rounded bg-white border border-gray-200">Node</li>
+              <li class="px-2 py-0.5 rounded bg-white border border-gray-200">Express</li>
+              <li class="px-2 py-0.5 rounded bg-white border border-gray-200">WebSockets</li>
+              <li class="px-2 py-0.5 rounded bg-white border border-gray-200">Redis</li>
+            </ul>
+            <ul class="mt-4 space-y-1.5 text-sm text-gray-600 list-disc list-inside">
+              <li>50% response time improvement using Redis caching and efficient message handling</li>
+              <li>Real‑time messaging between buyers and sellers</li>
+              <li>Caching layer for faster responses</li>
+            </ul>
+            <div class="mt-5 flex gap-3 text-sm">
+              <a class="px-3 py-1.5 rounded-md border border-gray-400 hover:border-black" href="https://github.com/Sarat20/uni-trade" target="_blank" rel="noopener">Code</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Certification -->
+    <section class="py-16">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 grid md:grid-cols-3 gap-8">
+        <h2 class="text-2xl font-bold md:col-span-1">Education</h2>
+        <div class="md:col-span-2 space-y-4">
+          <div class="p-5 rounded-xl border border-gray-300 bg-white">
+            <p class="font-semibold">B.Tech in Computer Science and Engineering</p>
+            <p class="text-sm text-gray-700">Indian Institute of Information Technology, Kottayam </p>
+            <p class="text-sm text-gray-700">(2022-2026) 8.7 cgpa</p>
+          </div>
+        
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Resume -->
+    <section class="py-16">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="rounded-2xl border border-gray-300 bg-white p-8 md:p-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+          <div>
+            <h3 class="text-xl font-semibold">Want the full story?</h3>
+            <p class="text-gray-700 text-sm mt-1">Download my latest resume with project impact and experience.</p>
+          </div>
+          <a href="https://drive.google.com/file/d/1XJIZL7B4uzVM5PI78E1fwpH-jxnuyasd/view?usp=sharing" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-md bg-black text-white hover:bg-gray-800">Download Resume</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-16 border-t border-gray-300">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 grid md:grid-cols-3 gap-8">
+        <h2 class="text-2xl font-bold md:col-span-1">Get in touch</h2>
+        <div class="md:col-span-2 space-y-4">
+          <p class="text-gray-700">I'm open to internships, freelance, and collaboration. Best way to reach me is LinkedIn or email.</p>
+          <div class="flex flex-wrap gap-3">
+            <a href="mailto:saratkumarkalagara2398s@gmail.com" class="px-4 py-2 rounded-md border border-gray-400 hover:border-black">Email</a>
+            <a href="tel:+918688632729" class="px-4 py-2 rounded-md border border-gray-400 hover:border-black">Call: +91 86886 32729</a>
+            <a href="https://www.linkedin.com/in/sarat-kumar-kalagara-673b2b264" target="_blank" rel="noopener" class="px-4 py-2 rounded-md border border-gray-400 hover:border-black">LinkedIn</a>
+            <a href="https://github.com/Sarat20" target="_blank" rel="noopener" class="px-4 py-2 rounded-md border border-gray-400 hover:border-black">GitHub</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="py-8 border-t border-gray-400 text-sm">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col md:flex-row items-center justify-between gap-4">
+      <p class="text-gray-500">© <span id="year"></span> Sarat Kumar Kalagara. All rights reserved.</p>
+      <div class="flex items-center gap-4 text-gray-500">
+        <a href="#home" class="hover:text-black">Top</a>
+        <a href="https://github.com/Sarat20" target="_blank" rel="noopener" class="hover:text-black">GitHub</a>
+        <a href="https://www.linkedin.com/in/sarat-kumar-kalagara-673b2b264" target="_blank" rel="noopener" class="hover:text-black">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    // Mobile menu toggle
+    const menuBtn = document.getElementById('mobileMenuBtn');
+    const menu = document.getElementById('mobileMenu');
+    if (menuBtn && menu) {
+      menuBtn.addEventListener('click', () => {
+        const isHidden = menu.classList.contains('hidden');
+        menu.classList.toggle('hidden');
+        menuBtn.setAttribute('aria-expanded', String(isHidden));
+      });
+      // Close on ESC
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && !menu.classList.contains('hidden')) {
+          menu.classList.add('hidden');
+          menuBtn.setAttribute('aria-expanded', 'false');
+        }
+      });
+      // Close when clicking outside
+      document.addEventListener('click', (e) => {
+        if (!menu.contains(e.target) && !menuBtn.contains(e.target)) {
+          if (!menu.classList.contains('hidden')) {
+            menu.classList.add('hidden');
+            menuBtn.setAttribute('aria-expanded', 'false');
+          }
+        }
+      });
+    }
+  </script>
+</body>
+</html>
